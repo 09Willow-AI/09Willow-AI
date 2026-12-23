@@ -1,16 +1,17 @@
-## Hi there 👋
+# Johan Esteban Hernández Medina
 
-<!--
-**09Willow-AI/09Willow-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring software developer in Charlotte, North Carolina. I'm studying programming, software development, and AI, and I use AI-assisted tools to explore ideas and build personal projects. I'm seeking my first opportunity in technology, including junior, trainee, and apprenticeship roles.
 
-Here are some ideas to get you started:
+## Learning and interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning web development through personal projects using HTML, CSS, and JavaScript. My interests include automation, AI agents, and digital products. I'm also actively improving my English.
+
+## Featured project
+
+[Midnight Garden](https://github.com/09Willow-AI/midnight-garden) is a browser game about a firefly gathering stars, planting flowers, and avoiding shadows. It was developed with AI assistance.
+
+[Play Midnight Garden](https://09willow-ai.github.io/midnight-garden/)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/johan-hernandez-aa32651b1/)
